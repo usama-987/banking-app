@@ -10,7 +10,7 @@ async function userRegisterController(req,res){
     const isExist = await userModel.findOne({email:email});
 
     if(isExist){
-        return res.status(422).json({message:"User Already Exist with this Email",status:"failed"});
+        return res.status(422).json({message:"User Already Exist with this Email",status:"failed faied"});
     }
 
     const user = await userModel.create({
